@@ -14,9 +14,9 @@ Deuxième paragraphe
 >test
 >test2emeligne
 
-*1 option1
-*2 option2
-*3 option3
+* option1
+* option2
+* option3
 + test+
 - test-
 
