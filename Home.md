@@ -23,6 +23,6 @@ Deuxième paragraphe
 [[Reddit|https://www.reddit.com/]]
 
 [Test d'une image](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/AiryBi_Imag_Surface.png/737px-AiryBi_Imag_Surface.png)
-[My Unicorn](https://github.com/unicorn.png)
+[My Unicorn](https://www.w3schools.com/css/img_fjords.jpg)
 
 <https://github.com/>
